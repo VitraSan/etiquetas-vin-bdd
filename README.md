@@ -1,5 +1,7 @@
 # Etiquetas VIN · BDD com Gherkin
 
+> **Este repositório foi arquivado.** O projeto continua em [portfolio-qa/projetos/etiquetas-vin-bdd](https://github.com/VitraSan/portfolio-qa/tree/main/projetos/etiquetas-vin-bdd).
+
 [![BDD](https://github.com/VitraSan/etiquetas-vin-bdd/actions/workflows/bdd.yml/badge.svg)](https://github.com/VitraSan/etiquetas-vin-bdd/actions/workflows/bdd.yml)
 
 Sistema de impressão de etiquetas veiculares por VIN especificado com **BDD**: as regras de negócio estão escritas em **Gherkin em português** e são executadas com **Cucumber**.
